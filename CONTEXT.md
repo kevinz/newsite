@@ -1,6 +1,6 @@
 # AI 原生 DevOps 技术品牌
 
-这是一个围绕 AI 原生 DevOps 转型建立的个人技术品牌语境，关注 DevOps 组织如何借助平台工程把 AI 从个人工具升级为组织能力。
+这是一个围绕企业级 Agent 系统架构建立的个人技术品牌语境，关注 Agent 进入企业组织后如何被拥有、被约束、被审计、被恢复——让 Agent 在企业里可信地工作。DevOps/SRE 是第一个住民，各种工作角色的 Agent 适用同一套模型。
 
 ## Language
 
@@ -41,11 +41,11 @@ _Avoid_: 一次性 AI 改造、从零重建平台
 _Avoid_: Agent 直连所有系统、仅供人使用的平台
 
 **作者**：
-以 `Kevin Zeng（Benz）` 统一署名的大厂架构师，实践背景覆盖平台权限、云平台、容器网络与平台、可信平台、Agent 平台和基础设施即代码。
-_Avoid_: kevin_zz、多个并列署名
+以 `Ben Zeng` 统一署名的大厂架构师，实践背景覆盖平台权限、云平台、容器网络与平台、可信平台、Agent 平台和基础设施即代码。
+_Avoid_: Kevin Zeng（Benz）、kevin_zz、多个并列署名
 
 **DevOps Gold**：
-由 Kevin Zeng（Benz）创建的个人技术品牌，聚焦 AI 原生 DevOps 与平台工程实践，公开内容以简体中文为主。
+由 Ben Zeng 创建的个人技术品牌，聚焦企业级 Agent 系统架构与平台工程实践，公开内容以简体中文为主。
 _Avoid_: Platform Engineering Lab、AI DevOps 掘金
 
 **行业译介**：

@@ -1,9 +1,9 @@
 ---
 title: 关于作者与编辑规则
-description: Kevin Zeng（Benz）的实践背景、公开联系方式，以及 DevOps Gold 对原创、行业译介、评论和授权翻译的编辑约定。
+description: Ben Zeng 的实践背景、公开联系方式，以及 DevOps Gold 对原创、行业译介、评论和授权翻译的编辑约定。
 ---
 
-## Kevin Zeng（Benz）
+## Ben Zeng（benzen）
 
 大厂架构师，长期参与平台型基础设施建设，实践领域覆盖：
 

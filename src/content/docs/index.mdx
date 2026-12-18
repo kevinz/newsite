@@ -1,21 +1,42 @@
 ---
 title: DevOps Gold
-description: AI 原生 DevOps 与平台工程实践
+description: 企业级 Agent 系统架构——让 Agent 在企业里可信地工作。四个持续系列：行动环境、记忆系统、可观测性 2.0 与 AI Infra，讲新路线，先讲 why 与 what，再讲 how。
 template: splash
 hero:
-  tagline: 让 AI 成为可治理的 DevOps 组织能力
+  tagline: 企业级 Agent 系统架构——让 Agent 在企业里可信地工作
   actions:
-    - text: 阅读核心观点
-      link: /blog/ai-to-organizational-capability/
+    - text: 进入四个系列
+      link: /series/
       icon: open-book
       variant: primary
-    - text: 关注 GitHub
-      link: https://github.com/kevinz
-      icon: github
+    - text: 读系列首篇
+      link: /blog/agentic-platform-kernel-environment-supply/
+      icon: pencil
       variant: secondary
 ---
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## 这个站在讲什么
+
+这个站讲**企业级 Agent 系统架构**：Agent 进入企业组织之后，如何被拥有、被约束、被审计、被恢复。SRE 只是第一个住民——后面客服、销售、财务等各种工作角色的 Agent，适用的都是同一套模型。Agent 是个新行当，路线还没定型；这个站不守旧路线，也不做纯实操教程，它追踪一条新路线——**Agent 本体正在趋同，差异化在环境供给**。每篇文章先讲清 why（为什么旧做法不够了）和 what（新路线长什么样），how 只讲到能验证判断的程度，实施细节下沉到代码仓库和后续篇章。
+
+四个系列是这条路线的四个切面，关心的读者可以直接切进自己那一类：
+
+<CardGrid>
+	<Card title="Agentic Platform Kernel" icon="rocket">
+		Agent 的**行动环境**怎么供给：所有权、权限边界、确定性门禁、持久执行与证据。[进入系列](/series/#agentic-platform-kernel)
+	</Card>
+	<Card title="Agent 记忆系统" icon="seti">
+		Agent 的**上下文**怎么供给：记忆的写入、压缩、检索与遗忘，以及它们在真实噪声下的失效方式。[进入系列](/series/#agent-记忆系统)
+	</Card>
+	<Card title="可观测性 2.0" icon="open-book">
+		**反馈与证据**怎么供给：宽事件、列式存储与 BubbleUp，为什么可观测性是 Agent 环境的一部分。[进入系列](/series/#可观测性-20)
+	</Card>
+	<Card title="AI Infra 学习笔记" icon="pencil">
+		**模型层**怎么工程化：推理工程、后训练与本地部署的动手记录，标注为学习笔记。[进入系列](/series/#ai-infra-学习笔记)
+	</Card>
+</CardGrid>
 
 ## 写给谁
 
@@ -38,23 +59,6 @@ DevOps Gold 写给正在推动团队从基础设施和流水线维护，走向**
 
 这是一条渐进路径：AI 先辅助人员工作，再被封装为可复用的平台能力，最终让 Agent 成为受治理的平台使用者。
 
-## 四个内容支柱
-
-<CardGrid stagger>
-	<Card title="组织转型" icon="rocket">
-		DevOps 团队如何以可持续的节奏，走向平台工程与 AI 原生工作方式。
-	</Card>
-	<Card title="Agent 可操作平台" icon="seti">
-		能力契约、上下文、权限、护栏、评测与反馈如何共同约束 Agent 行为。
-	</Card>
-	<Card title="存量系统平台化" icon="pencil">
-		如何整合 ECS、Jenkins、GitLab、容器平台、IaC 和长期运行的自建服务。
-	</Card>
-	<Card title="可信与治理" icon="open-book">
-		身份、权限、供应链、安全边界和生产责任如何在 AI 时代继续成立。
-	</Card>
-</CardGrid>
-
 ## 最新内容
 
 <CardGrid>
@@ -64,12 +68,12 @@ DevOps Gold 写给正在推动团队从基础设施和流水线维护，走向**
 		为什么个人使用 AI 不等于组织获得 AI 能力，以及平台工程如何让 Agent 安全进入真实的交付与运维系统。
 	</Card>
 	<Card title="持续更新" icon="pencil">
-		后续将以原创、行业译介、评论和授权翻译，讨论小团队的平台化判断、Agent 权限、IaC 与国内自建系统场景。 [查看全部文章](/blog/)
+		文章按系列持续更新：Agentic Platform Kernel、Agent 记忆系统、可观测性 2.0 与 AI Infra 学习笔记，主线是环境供给。[查看系列总览](/series/) · [查看全部文章](/blog/)
 	</Card>
 </CardGrid>
 
 ## 关于作者
 
-**Kevin Zeng（Benz）**，大厂架构师，实践领域覆盖平台权限、云平台、容器网络与平台、可信平台、Agent 平台和基础设施即代码。
+**Ben Zeng**，大厂架构师，实践领域覆盖平台权限、云平台、容器网络与平台、可信平台、Agent 平台和基础设施即代码。
 
 本站使用匿名化场景分享工程判断，不披露雇主、内部系统和敏感数据。更多经历、联系方式与编辑规则见[关于作者](/about/)。

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#0d1117"/>
+<text x="60" y="80" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="42" font-weight="700" fill="#e6edf3">Agent 本体趋同，差异化在环境供给</text>
+<text x="60" y="125" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="24" fill="#8b949e">本体是零件 · 环境是产品 · 让 Agent 在企业里可信地工作</text>
+<g font-family="PingFang SC,Microsoft YaHei,sans-serif">
+<rect x="60" y="220" width="300" height="200" rx="16" fill="#161b22" stroke="#30363d"/>
+<text x="90" y="275" font-size="28" font-weight="700" fill="#e6edf3">Agent 本体</text>
+<text x="90" y="320" font-size="22" fill="#8b949e">推理循环 · 工具调用</text>
+<text x="90" y="355" font-size="22" fill="#8b949e">模型厂商与框架在收敛</text>
+<text x="90" y="395" font-size="22" fill="#d29922">薄 · 可替换</text>
+<text x="385" y="330" font-size="36" fill="#8b949e">住进</text>
+<rect x="480" y="190" width="660" height="330" rx="16" fill="#161b22" stroke="#1f6feb" stroke-width="2"/>
+<text x="515" y="245" font-size="28" font-weight="700" fill="#e6edf3">平台供给的环境（env-kernel）</text>
+<text x="515" y="305" font-size="24" fill="#e6edf3">所有权 Project · Golden Path 契约</text>
+<text x="515" y="355" font-size="24" fill="#e6edf3">身份与授权边界 · 确定性 Gate</text>
+<text x="515" y="405" font-size="24" fill="#e6edf3">持久执行 · Evidence 证据链</text>
+<text x="515" y="465" font-size="22" fill="#3fb950">知道代表谁 · 能碰什么 · 风险由谁判定 · 崩了怎么恢复</text>
+</g>
+</svg>
