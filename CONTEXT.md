@@ -41,11 +41,11 @@ _Avoid_: 一次性 AI 改造、从零重建平台
 _Avoid_: Agent 直连所有系统、仅供人使用的平台
 
 **作者**：
-以 `Kevin Zeng（Benz）` 统一署名的大厂架构师，实践背景覆盖平台权限、云平台、容器网络与平台、可信平台、Agent 平台和基础设施即代码。
-_Avoid_: kevin_zz、多个并列署名
+以 `Ben Zeng` 统一署名的大厂架构师，实践背景覆盖平台权限、云平台、容器网络与平台、可信平台、Agent 平台和基础设施即代码。
+_Avoid_: Kevin Zeng（Benz）、kevin_zz、多个并列署名
 
 **DevOps Gold**：
-由 Kevin Zeng（Benz）创建的个人技术品牌，聚焦 AI 原生 DevOps 与平台工程实践，公开内容以简体中文为主。
+由 Ben Zeng 创建的个人技术品牌，聚焦 AI 原生 DevOps 与平台工程实践，公开内容以简体中文为主。
 _Avoid_: Platform Engineering Lab、AI DevOps 掘金
 
 **行业译介**：

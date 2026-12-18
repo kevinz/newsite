@@ -14,7 +14,7 @@ draft: false
 
 > 这是「Agentic Platform Kernel」系列的第一篇。代码、ADR 与五幕演示脚本在 GitHub：[kevinz/env-kernel](https://github.com/kevinz/env-kernel)。系列索引见[系列总览](/series/)。
 
-> Kevin Zeng（Benz），平台工程 / AI Infra 架构师。本文记录我 2026 年 12 月做的一个 POC：Agentic Platform Kernel。它不是一个 Agent 框架，也不是又一个聊天机器人壳子。它试图回答一个更靠下的问题：如果 Agent 本体正在趋同，平台工程师真正应该供给的，到底是什么？
+> Ben Zeng，平台工程 / AI Infra 架构师。本文记录我 2026 年 12 月做的一个 POC：Agentic Platform Kernel。它不是一个 Agent 框架，也不是又一个聊天机器人壳子。它试图回答一个更靠下的问题：如果 Agent 本体正在趋同，平台工程师真正应该供给的，到底是什么？
 
 ## 一、先说判断：本体趋同，环境分化
 

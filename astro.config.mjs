@@ -45,7 +45,7 @@ export default defineConfig({
 				},
 			],
 			head: [
-				{ tag: 'meta', attrs: { name: 'author', content: 'Kevin Zeng（Benz）' } },
+				{ tag: 'meta', attrs: { name: 'author', content: 'Ben Zeng' } },
 				{ tag: 'meta', attrs: { property: 'og:type', content: 'website' } },
 				{ tag: 'meta', attrs: { property: 'og:site_name', content: 'DevOps Gold' } },
 				{
@@ -69,7 +69,7 @@ export default defineConfig({
 				starlightBlog({
 					authors: {
 						benz: {
-							name: 'Kevin Zeng（Benz）',
+							name: 'Ben Zeng',
 							url: 'https://devops.gold/about/',
 						},
 					},
