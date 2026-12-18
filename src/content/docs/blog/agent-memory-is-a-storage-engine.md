@@ -42,3 +42,11 @@ draft: false
 所以我现在的检查单是五件：admission policy、coverage invariant、provenance 指针、superseded 版本链、verifier。五件齐了，记忆是一种资源，有 owner、有边界、有生命周期；缺了，它只是一个 prompt 技巧。
 
 还没想清的是成本曲线。写路径用大模型，质量有了，账单也来了。能不能用大模型当老师，把 admission 的判断蒸馏进本地小模型？这是我下一步要跑的实验。
+
+## 参考
+
+- Mastra Observational Memory：[研究页](https://mastra.ai/research/observational-memory)、[文档](https://mastra.ai/docs/memory/observational-memory)、[开源实现](https://github.com/mastra-ai/mastra)（packages/memory）
+- Agent Zero Memory: Provenance-Aware Long-Term Memory for LLM Agents，Wu & Zhu，[arXiv:2608.29606](https://arxiv.org/abs/2608.29606)
+- EverMemOS: A Self-Organizing Memory Operating System for Structured Long-Horizon Reasoning，Hu et al.，[arXiv:2601.02163](https://arxiv.org/abs/2601.02163)，[开源](https://github.com/EverMind-AI/EverMemOS)
+- LongMemEval 基准：[arXiv:2410.10813](https://arxiv.org/abs/2410.10813)
+- 上述业界分数均为厂商/论文自报、口径不一，本文只引用机制；实验数字为本文实测，过程见系列第二篇。

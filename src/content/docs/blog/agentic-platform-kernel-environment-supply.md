@@ -62,3 +62,10 @@ Agent 也一样。**真正拉开差距的，是 Agent 生活在什么环境里�
 接下来这个系列会逐篇展开：Project 与所有权、授权三分、Hybrid Golden Path、持久执行与 Evidence、五幕复盘。每篇只回答一个问题。
 
 我现在的结论很简单：给 Agent 一台空白机器和宽泛凭证，是把平台的责任推给概率；给它一个供给充分的环境——知道自己代表谁、能碰什么、风险由谁判定、崩了怎么恢复、事后如何审计——才是平台工程在这个时代该做的事。
+
+## 参考
+
+- 本文 POC 代码、ADR 与五幕演示脚本：[kevinz/env-kernel](https://github.com/kevinz/env-kernel)
+- Kubernetes 资源模型与 RBAC/admission：[kubernetes.io](https://kubernetes.io/docs/concepts/overview/working-with-objects/)
+- Temporal 持久执行：[temporal.io](https://temporal.io/)
+- Cedar 策略语言：[cedarpolicy.com](https://www.cedarpolicy.com/)
