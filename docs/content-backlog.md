@@ -55,9 +55,12 @@
 
 ### 系列一 · Agentic Platform Kernel（原创）
 
-- [x] Agent 本体趋同，差异化在环境供给（2026-12-18，系列首篇；代码仓库 kevinz/env-kernel）
+- [x] Agent 本体趋同，差异化在环境供给（2026-12-18，系列首篇；代码仓库 kevinz/env-kernel；原九节长文拆分后的主张篇，完整版保留在仓库 ARTICLE.zh.md）
+- [ ] Project 是什么：应用系统 × 环境，和四种所有权形态
 - [ ] 授权三分：RBAC 管控制面、Admission 管引用、Cedar 管数据面
 - [ ] Hybrid Golden Path：概率步与确定性 Gate 如何闭环
+- [ ] 持久执行与 Evidence：崩了怎么办，审计为什么不是日志
+- [ ] 五幕演示复盘：实证过程和还没证明什么
 
 ### 系列二 · Agent 记忆系统（原创 / 学习笔记）
 
