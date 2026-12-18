@@ -55,7 +55,7 @@
 
 ### 系列一 · Agentic Platform Kernel（原创）
 
-- [x] Agent 本体趋同，差异化在环境供给（2026-12-18，系列首篇；代码仓库 kevinz/agentic-platform-kernel）
+- [x] Agent 本体趋同，差异化在环境供给（2026-12-18，系列首篇；代码仓库 kevinz/env-kernel）
 - [ ] 授权三分：RBAC 管控制面、Admission 管引用、Cedar 管数据面
 - [ ] Hybrid Golden Path：概率步与确定性 Gate 如何闭环
 
