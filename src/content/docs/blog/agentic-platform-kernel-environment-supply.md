@@ -14,6 +14,8 @@ draft: false
 
 > Ben Zeng，平台工程 / AI Infra 架构师。这是「Agentic Platform Kernel」系列的第一篇，只讲一个判断；细节在后续篇章和代码仓库 [kevinz/env-kernel](https://github.com/kevinz/env-kernel) 里渐进展开。
 
+![Agent 本体趋同，差异化在环境供给：本体薄且可替换，平台供给所有权、Golden Path、授权边界、确定性 Gate、持久执行与 Evidence](/images/env-kernel-environment-supply-hero.svg)
+
 我以前以为，Agent 平台的竞争在本体——推理循环够不够聪明，工具调用稳不稳，上下文工程细不细。
 
 后来我改主意了。
