@@ -14,7 +14,7 @@ DevOps Gold 讲**企业级 Agent 系统架构**——让 Agent 在企业里可�
 Agent 的行动环境怎么供给：Project 所有权、Golden Path、确定性 Gate、持久执行与 Evidence。代码与决策记录在 GitHub：[kevinz/env-kernel](https://github.com/kevinz/env-kernel)。
 
 - [Agent 本体趋同，差异化在环境供给](/blog/agentic-platform-kernel-environment-supply/)（2026-12-18）
-- 计划中：Project 是什么——应用系统 × 环境，和四种所有权形态
+- [Project 是什么：应用系统 × 环境，和四种所有权形态](/blog/agentic-platform-kernel-project-ownership/)（2026-12-18）
 - 计划中：授权三分——RBAC 管控制面、Admission 管引用、Cedar 管数据面
 - 计划中：Hybrid Golden Path——概率步与确定性 Gate 如何闭环
 - 计划中：持久执行与 Evidence——崩了怎么办，审计为什么不是日志
