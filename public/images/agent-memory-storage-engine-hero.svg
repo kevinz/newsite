@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#0d1117"/>
+<text x="60" y="80" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="42" font-weight="700" fill="#e6edf3">Agent 记忆不是魔法，它是一个存储引擎</text>
+<text x="60" y="125" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="24" fill="#8b949e">原始日志是真相源 · 观察日志是物化视图 · 向量只是索引</text>
+<g font-family="PingFang SC,Microsoft YaHei,sans-serif">
+<rect x="60" y="220" width="220" height="130" rx="14" fill="#161b22" stroke="#58a6ff" stroke-width="2"/>
+<text x="170" y="270" text-anchor="middle" font-size="26" font-weight="700" fill="#e6edf3">原始对话</text>
+<text x="170" y="308" text-anchor="middle" font-size="20" fill="#8b949e">WAL · 只追加</text>
+<text x="300" y="295" font-size="30" fill="#f0883e">→</text>
+<rect x="345" y="220" width="220" height="130" rx="14" fill="#161b22" stroke="#f0883e" stroke-width="3"/>
+<text x="455" y="270" text-anchor="middle" font-size="26" font-weight="700" fill="#e6edf3">Observer 压实</text>
+<text x="455" y="308" text-anchor="middle" font-size="20" fill="#8b949e">admission 决定记什么</text>
+<text x="585" y="295" font-size="30" fill="#f0883e">→</text>
+<rect x="630" y="220" width="220" height="130" rx="14" fill="#161b22" stroke="#3fb950" stroke-width="2"/>
+<text x="740" y="270" text-anchor="middle" font-size="26" font-weight="700" fill="#e6edf3">观察日志</text>
+<text x="740" y="308" text-anchor="middle" font-size="20" fill="#8b949e">materialized view</text>
+<text x="870" y="295" font-size="30" fill="#f0883e">→</text>
+<rect x="915" y="220" width="220" height="130" rx="14" fill="#161b22" stroke="#58a6ff" stroke-width="2"/>
+<text x="1025" y="270" text-anchor="middle" font-size="26" font-weight="700" fill="#e6edf3">上下文窗口</text>
+<text x="1025" y="308" text-anchor="middle" font-size="20" fill="#8b949e">working set</text>
+<rect x="345" y="420" width="505" height="90" rx="14" fill="none" stroke="#d29922" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="597" y="458" text-anchor="middle" font-size="22" fill="#d29922">断裂点：语义压缩有损不可逆</text>
+<text x="597" y="490" text-anchor="middle" font-size="20" fill="#8b949e">补 provenance · 原始日志保留 · verifier</text>
+<text x="60" y="575" font-size="20" fill="#8b949e">企业级 Agent 系统架构 · 记忆系统系列 · Ben Zeng</text>
+</g></svg>
