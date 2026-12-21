@@ -47,3 +47,6 @@ Agent 的上下文怎么供给：记忆的写入、压缩、检索与遗忘，�
 追踪企业级 Agent 架构的外部信号：译介值得看的原文，只加一句话点评。判断标准不变——先建身份、Gate 与证据这条问责链，其余都是扩展。
 
 - [雷达 001：Agent 基础设施是机房，不是配件](/blog/radar-001-agent-infrastructure/)（2026-12-21，Weave Intelligence 全文翻译）
+- [雷达 002：什么是 Agentic Platform？](/blog/radar-002-what-is-agentic-platform/)（2026-12-21，Weave Intelligence 全文翻译）
+- [雷达 003：Agent harness 设计是一项平台工程工作](/blog/radar-003-agent-harness-design/)（2026-12-21，Weave Intelligence 全文翻译）
+- [雷达 004：什么是 AI 软件工厂？](/blog/radar-004-ai-software-factory/)（2026-12-21，Weave Intelligence 全文翻译）
