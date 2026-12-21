@@ -30,7 +30,7 @@ Agent基础设施（Agent infrastructure）是企业中运行每一个Agent并�
 
 Agent基础设施是各业务职能部门运行Agent工作负载的共享底座，构成了Agent平台（Agentic Platform）的最底层。例如，在软件研发领域，它就是Agent工程平台（Agentic Engineering Platform）的底层基础。
 
-![图 1：Agent 企业全景——五条业务线的 Agentic Platform 共用同一套 Path 规范层与 Agent 基础设施层](/images/radar-001-the-agentic-enterprise.png)
+![图 1：Agent 企业全景——五条业务线的 Agentic Platform 共用同一套 Path 规范层与 Agent 基础设施层](/images/radar-001-the-agentic-enterprise.svg)
 
 *图 1. Agent 企业（The Agentic Enterprise）。图源：Weave Intelligence*
 
@@ -52,7 +52,7 @@ LLM 服务（LLM serving）主要涵盖模型部署与推理运维。MLOps 的�
 
 Weave Intelligence 的Agent平台参考架构将Agent基础设施划分为 10 个支柱：运行层占 4 个，治理与模型平面各占 3 个。市场、销售、财务和研发等部门的Agent都可以复用同一套基础设施，变化的只是工具以及穿过这些工具的路径。
 
-![图 2：Agent 基础设施三平面十支柱——Harness 四支柱、Governance 三支柱、Models 三支柱，含各支柱的代表厂商](/images/radar-001-agent-infrastructure.png)
+![图 2：Agent 基础设施三平面十支柱——Harness 四支柱、Governance 三支柱、Models 三支柱，含各支柱的代表厂商](/images/radar-001-agent-infrastructure.svg)
 
 *图 2. Agent 基础设施：三个平面，十个支柱。图源：Weave Intelligence*
 
