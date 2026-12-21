@@ -1,0 +1,17 @@
+---
+import Default from '@astrojs/starlight/components/Head.astro';
+
+// og:type / article:published_time 按页面类型输出：
+// 带 date 的 blog 文章为 article，其余为 website。
+// og:image 仍用 astro.config 里的全站默认图——文章 hero 是 SVG，
+// 社交平台对 SVG og 图兼容性差，暂不逐篇替换。
+const entry = Astro.locals.starlightRoute?.entry;
+const slug = entry?.id ?? entry?.slug ?? '';
+const date = entry?.data?.date;
+const isArticle = slug.startsWith('blog/') && Boolean(date);
+const published = date ? new Date(date).toISOString() : null;
+---
+
+<Default><slot /></Default>
+<meta property="og:type" content={isArticle ? 'article' : 'website'} />
+{isArticle && published && <meta property="article:published_time" content={published} />}
