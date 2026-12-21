@@ -1,11 +1,11 @@
 ---
 title: DevOps Gold
-description: 企业级 Agent 系统架构——让 Agent 在企业里可信地工作。四个持续系列：行动环境、记忆系统、可观测性 2.0 与 AI Infra，讲新路线，先讲 why 与 what，再讲 how。
+description: 企业级 Agent 系统架构——让 Agent 在企业里可信地工作。四个持续系列与企业级 AI 雷达：行动环境、记忆系统、可观测性 2.0、AI Infra 与外部信号追踪，讲新路线，先讲 why 与 what，再讲 how。
 template: splash
 hero:
   tagline: 企业级 Agent 系统架构——让 Agent 在企业里可信地工作
   actions:
-    - text: 进入四个系列
+    - text: 进入系列与雷达
       link: /series/
       icon: open-book
       variant: primary
@@ -21,7 +21,7 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
 
 这个站讲**企业级 Agent 系统架构**：Agent 进入企业组织之后，如何被拥有、被约束、被审计、被恢复。SRE 只是第一个住民——后面客服、销售、财务等各种工作角色的 Agent，适用的都是同一套模型。Agent 是个新行当，路线还没定型；这个站不守旧路线，也不做纯实操教程，它追踪一条新路线——**Agent 本体正在趋同，差异化在环境供给**。每篇文章先讲清 why（为什么旧做法不够了）和 what（新路线长什么样），how 只讲到能验证判断的程度，实施细节下沉到代码仓库和后续篇章。
 
-四个系列是这条路线的四个切面，关心的读者可以直接切进自己那一类：
+四个系列是这条路线的四个切面，外加一个追踪外部信号的雷达栏目，关心的读者可以直接切进自己那一类：
 
 <CardGrid>
 	<Card title="Agentic Platform Kernel" icon="rocket">
@@ -35,6 +35,9 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
 	</Card>
 	<Card title="AI Infra 学习笔记" icon="pencil">
 		**模型层**怎么工程化：推理工程、后训练与本地部署的动手记录，标注为学习笔记。[进入系列](/series/#ai-infra-学习笔记)
+	</Card>
+	<Card title="企业级 AI 雷达" icon="star">
+		追踪企业级 Agent 架构的**外部信号**：译介原文，只加一句话点评。[进入雷达](/series/#企业级-ai-雷达)
 	</Card>
 </CardGrid>
 
