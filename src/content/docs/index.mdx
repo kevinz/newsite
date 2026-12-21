@@ -30,53 +30,37 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
 	<Card title="Agent 记忆系统" icon="seti">
 		Agent 的**上下文**怎么供给：记忆的写入、压缩、检索与遗忘，以及它们在真实噪声下的失效方式。[进入系列](/series/#agent-记忆系统)
 	</Card>
-	<Card title="可观测性 2.0" icon="open-book">
-		**反馈与证据**怎么供给：宽事件、列式存储与 BubbleUp，为什么可观测性是 Agent 环境的一部分。[进入系列](/series/#可观测性-20)
+	<Card title="可观测性 2.0（筹备中）" icon="open-book">
+		**反馈与证据**怎么供给：宽事件、列式存储与 BubbleUp，为什么可观测性是 Agent 环境的一部分。首篇筹备中。[查看路线图](/series/#可观测性-20)
 	</Card>
-	<Card title="AI Infra 学习笔记" icon="pencil">
-		**模型层**怎么工程化：推理工程、后训练与本地部署的动手记录，标注为学习笔记。[进入系列](/series/#ai-infra-学习笔记)
+	<Card title="AI Infra 学习笔记（筹备中）" icon="pencil">
+		**模型层**怎么工程化：推理工程、后训练与本地部署的动手记录，标注为学习笔记。首篇筹备中。[查看路线图](/series/#ai-infra-学习笔记)
 	</Card>
 	<Card title="企业级 AI 雷达" icon="star">
-		追踪企业级 Agent 架构的**外部信号**：译介原文，只加一句话点评。[进入雷达](/series/#企业级-ai-雷达)
+		追踪企业级 Agent 架构的**外部信号**：外部原文全文翻译，只加一句话点评。[进入雷达](/series/#企业级-ai-雷达)
 	</Card>
 </CardGrid>
 
 ## 写给谁
 
-DevOps Gold 写给正在推动团队从基础设施和流水线维护，走向**平台产品与 AI 能力建设**的 DevOps/SRE 负责人。
-
-<CardGrid>
-	<Card title="复杂度，而不是人数" icon="seti">
-		无论团队大小，只要交付链路跨越 ECS、Jenkins、GitLab、容器平台、权限系统和内部服务，就已经需要平台化治理。
-	</Card>
-	<Card title="从存量系统出发" icon="pencil">
-		这里不假设企业拥有一套干净的云原生环境。自建系统不是需要掩盖的历史包袱，而是转型必须面对的真实起点。
-	</Card>
-</CardGrid>
+DevOps Gold 写给正在把 Agent 带进企业组织的**平台与架构负责人**：Agent 不再只是个人工具，而是要被拥有、被约束、被审计的组织成员时，环境该怎么供给。
 
 ## 核心判断
 
-> **AI 原生 DevOps 不是给每个工具接一个大模型，也不是推倒重建一套理想化的云原生平台。**
+> **Agent 本体正在趋同，差异化在环境供给。**
 
-平台工程要在既有系统之上建立统一的**能力契约、上下文、权限、护栏和反馈**，使人和 Agent 都能安全地完成交付与运维。
-
-这是一条渐进路径：AI 先辅助人员工作，再被封装为可复用的平台能力，最终让 Agent 成为受治理的平台使用者。
+推理循环会被模型厂商和框架收敛，半衰期很短；真正拉开差距的，是 Agent 生活在什么环境里——所有权、权限边界、确定性门禁、持久执行与证据。平台的活，是把这套环境供给做好，让 Agent 在企业里可信地工作。
 
 ## 最新内容
 
-<CardGrid>
-	<Card title="系列首篇 · 原创" icon="open-book">
-		[Agent 本体趋同，差异化在环境供给](/blog/agentic-platform-kernel-environment-supply/)
+- `2026-12-21` · 行业译介 · [雷达 004：什么是 AI 软件工厂？](/blog/radar-004-ai-software-factory/)
+- `2026-12-21` · 行业译介 · [雷达 003：Agent harness 设计是一项平台工程工作](/blog/radar-003-agent-harness-design/)
+- `2026-12-21` · 行业译介 · [雷达 002：什么是 Agentic Platform？](/blog/radar-002-what-is-agentic-platform/)
 
-		[Agent 记忆不是魔法，它是一个存储引擎](/blog/agent-memory-is-a-storage-engine/)
-	</Card>
-	<Card title="持续更新" icon="pencil">
-		文章按系列持续更新：Agentic Platform Kernel、Agent 记忆系统、可观测性 2.0 与 AI Infra 学习笔记，主线是环境供给。[查看系列总览](/series/) · [查看全部文章](/blog/)
-	</Card>
-</CardGrid>
+[查看全部文章](/blog/) · [系列总览](/series/)
 
 ## 关于作者
 
-**Ben Zeng**，大厂架构师，实践领域覆盖平台权限、云平台、容器网络与平台、可信平台、Agent 平台和基础设施即代码。
+**Ben Zeng**，平台工程 / AI Infra 架构师，实践领域覆盖平台权限、云平台、容器平台、可信平台与 Agent 平台。开源项目 [env-kernel](https://github.com/kevinz/env-kernel)：企业级 Agent 的环境内核，核心契约在内、其余皆扩展。
 
 本站使用匿名化场景分享工程判断，不披露雇主、内部系统和敏感数据。更多经历、联系方式与编辑规则见[关于作者](/about/)。

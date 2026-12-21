@@ -1,6 +1,7 @@
 ---
 title: "企业级 AI 雷达 001：Agent 基础设施是机房，不是配件"
 description: "Weave Intelligence《Agent infrastructure: The engine room of an Agentic Platform》全文翻译：三平面十支柱——运行层、治理、模型，以及为什么 Agent 基础设施要集中建设。文末一句话点评。"
+excerpt: "Weave Intelligence《Agent infrastructure: The engine room of an Agentic Platform》全文翻译：三平面十支柱——运行层、治理、模型，以及为什么 Agent 基础设施要集中建设。文末一句话点评。"
 date: 2026-12-21
 authors:
   - benz
@@ -16,7 +17,7 @@ draft: false
 **Ben Zeng** · 企业级 AI 雷达 · 全文翻译
 原文：Weave Intelligence，《Agent infrastructure: The engine room of an Agentic Platform》，2026-12-11
 https://weaveintelligence.io/blog/agent-infrastructure-the-engine-room-of-an-agentic-platform
-译者注：Gemini（Hydrogen 档）全文忠实翻译，小马核对数字与术语；术语首次出现加中文注释。
+译者注：AI 辅助翻译、作者核对数字与术语；术语首次出现加中文注释。
 
 ---
 

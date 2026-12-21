@@ -1,6 +1,7 @@
 ---
 title: "企业级 AI 雷达 003：Agent harness 设计是一项平台工程工作"
 description: "Weave Intelligence《Agent harness design is a platform engineering job》全文翻译：同一模型只换 harness 带来 34 个百分点差距，上下文、能力、执行、评估四组件。文末一句话点评。"
+excerpt: "Weave Intelligence《Agent harness design is a platform engineering job》全文翻译：同一模型只换 harness 带来 34 个百分点差距，上下文、能力、执行、评估四组件。文末一句话点评。"
 date: 2026-12-21
 authors:
   - benz
@@ -16,7 +17,7 @@ draft: false
 **Ben Zeng** · 企业级 AI 雷达 · 全文翻译
 原文：Weave Intelligence，《Agent harness design is a platform engineering job》，2026-11-27
 https://weaveintelligence.io/blog/agent-harness-design-platform-engineering
-译者注：Gemini（Hydrogen 档）全文忠实翻译，小马核对数字与术语；术语首次出现加中文注释。
+译者注：AI 辅助翻译、作者核对数字与术语；术语首次出现加中文注释。
 
 ---
 

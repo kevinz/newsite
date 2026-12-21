@@ -1,6 +1,7 @@
 ---
 title: "企业级 AI 雷达 004：什么是 AI 软件工厂？"
 description: "Weave Intelligence《What is an AI software factory?》全文翻译：软件工厂是 Level 3/4 自主度的 Agent 工程平台，Gate 决定自主权。文末一句话点评。"
+excerpt: "Weave Intelligence《What is an AI software factory?》全文翻译：软件工厂是 Level 3/4 自主度的 Agent 工程平台，Gate 决定自主权。文末一句话点评。"
 date: 2026-12-21
 authors:
   - benz
@@ -16,7 +17,7 @@ draft: false
 **Ben Zeng** · 企业级 AI 雷达 · 全文翻译
 原文：Weave Intelligence，《What is an AI software factory?》，2026-10-14
 https://weaveintelligence.io/blog/ai-software-factory
-译者注：Gemini（Hydrogen 档）全文忠实翻译，小马核对数字与术语；术语首次出现加中文注释。
+译者注：AI 辅助翻译、作者核对数字与术语；术语首次出现加中文注释。
 
 ---
 
