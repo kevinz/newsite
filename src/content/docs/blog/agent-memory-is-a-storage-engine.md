@@ -1,6 +1,7 @@
 ---
 title: "Agent 记忆不是魔法，它是一个存储引擎"
 description: 把 Agent 记忆当向量库，是把索引当数据库。跑完三组实验后我的判断变了：记忆是存储引擎问题——admission、coverage、provenance、版本链、verifier。
+excerpt: "把 Agent 记忆当向量库，是把索引当数据库。跑完三组实验后我的判断变了：记忆是存储引擎问题——admission、coverage、provenance、版本链、verifier。"
 date: 2026-12-18
 authors:
   - benz

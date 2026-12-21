@@ -46,7 +46,6 @@ export default defineConfig({
 			],
 			head: [
 				{ tag: 'meta', attrs: { name: 'author', content: 'Ben Zeng' } },
-				{ tag: 'meta', attrs: { property: 'og:type', content: 'website' } },
 				{ tag: 'meta', attrs: { property: 'og:site_name', content: 'DevOps Gold' } },
 				{
 					tag: 'meta',
@@ -63,6 +62,8 @@ export default defineConfig({
 			components: {
 				DraftContentNotice: './src/components/DraftContentNotice.astro',
 				Pagination: './src/components/BlogPagination.astro',
+				SocialIcons: './src/components/HeaderNav.astro',
+				Head: './src/components/Head.astro',
 			},
 			sidebar: [],
 			plugins: [

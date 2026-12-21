@@ -1,6 +1,7 @@
 ---
 title: "企业级 AI 雷达 002：什么是 Agentic Platform？"
 description: "Weave Intelligence《What is an Agentic Platform?》全文翻译：工具层、path spec、Agent 基础设施三层，以及为什么工作单元是 path 而不是 Agent。文末一句话点评。"
+excerpt: "Weave Intelligence《What is an Agentic Platform?》全文翻译：工具层、path spec、Agent 基础设施三层，以及为什么工作单元是 path 而不是 Agent。文末一句话点评。"
 date: 2026-12-21
 authors:
   - benz
@@ -16,7 +17,7 @@ draft: false
 **Ben Zeng** · 企业级 AI 雷达 · 全文翻译
 原文：Weave Intelligence，《What is an Agentic Platform?》，2026-11-10
 https://weaveintelligence.io/blog/what-is-an-agentic-platform
-译者注：Gemini（Hydrogen 档）全文忠实翻译，小马核对数字与术语；术语首次出现加中文注释。
+译者注：AI 辅助翻译、作者核对数字与术语；术语首次出现加中文注释。
 
 ---
 
