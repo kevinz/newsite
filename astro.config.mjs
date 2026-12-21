@@ -32,6 +32,7 @@ export default defineConfig({
 		...integrations,
 		starlight({
 			title: 'DevOps Gold',
+			customCss: ['./src/styles/custom.css'],
 			locales: {
 				root: { label: '中文', lang: 'zh-CN' },
 			},

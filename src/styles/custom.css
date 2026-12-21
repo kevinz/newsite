@@ -1,0 +1,77 @@
+/* DevOps Gold 文章可读性层（2026-12-21）
+   目标：正文像长文站而不是文档站——字号/行高/段距、H2 视觉锚点、判断句块。
+   只动排版，不动 Starlight 布局结构。 */
+
+:root {
+	--sl-content-width: 48rem;
+	--dg-gold: #b8860b;
+	--dg-gold-soft: rgba(184, 134, 11, 0.08);
+}
+
+:root[data-theme='dark'] {
+	--dg-gold: #e3b341;
+	--dg-gold-soft: rgba(227, 179, 65, 0.1);
+}
+
+/* 正文：18px / 1.8，段间距加大 */
+.sl-markdown-content {
+	font-size: 1.125rem;
+	line-height: 1.8;
+}
+
+.sl-markdown-content > p {
+	margin-block: 1.15em;
+}
+
+.sl-markdown-content li {
+	line-height: 1.8;
+}
+
+/* H2：左侧金色条 + 上间距，滚动中可定位提纲 */
+.sl-markdown-content h2 {
+	font-size: 1.65rem;
+	line-height: 1.4;
+	margin-top: 2.4em;
+	padding-inline-start: 0.6rem;
+	border-inline-start: 4px solid var(--dg-gold);
+}
+
+/* H3：降一档，与 H2 拉开层级 */
+.sl-markdown-content h3 {
+	font-size: 1.3rem;
+	line-height: 1.45;
+	margin-top: 1.9em;
+}
+
+/* 判断句块：:::note[判断] —— 全站视觉签名 */
+.sl-markdown-content .starlight-aside--note {
+	border-inline-start: 4px solid var(--dg-gold);
+	background-color: var(--dg-gold-soft);
+	border-radius: 0 0.5rem 0.5rem 0;
+	padding: 1rem 1.25rem;
+	font-size: 1.15rem;
+	line-height: 1.75;
+}
+
+.sl-markdown-content .starlight-aside--note .starlight-aside__title {
+	color: var(--dg-gold);
+	font-size: 0.95rem;
+	letter-spacing: 0.08em;
+}
+
+/* 署名引用块：弱化，与判断句块区分 */
+.sl-markdown-content blockquote {
+	border-inline-start: 3px solid var(--sl-color-gray-5);
+	color: var(--sl-color-gray-2);
+	font-size: 0.95em;
+}
+
+/* 移动端：字号略降，保行长 */
+@media (max-width: 50rem) {
+	.sl-markdown-content {
+		font-size: 1.0625rem;
+	}
+	.sl-markdown-content h2 {
+		font-size: 1.45rem;
+	}
+}
