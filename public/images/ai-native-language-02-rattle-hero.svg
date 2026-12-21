@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#0d1117"/>
+<text x="60" y="80" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="42" font-weight="700" fill="#e6edf3">同一条边界，两种守法</text>
+<text x="60" y="125" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="24" fill="#8b949e">Vec 取值：下标必须在范围内——运行时兜底，还是签名里的证明义务</text>
+<g font-family="PingFang SC,Microsoft YaHei,sans-serif">
+<rect x="60" y="180" width="510" height="320" rx="16" fill="#161b22" stroke="#30363d"/>
+<text x="90" y="240" font-size="30" font-weight="700" fill="#e6edf3">Rust：运行时检查守</text>
+<text x="90" y="300" font-size="23" fill="#8b949e">越界访问 → panic</text>
+<text x="90" y="350" font-size="23" fill="#8b949e">正确性靠测试覆盖</text>
+<text x="90" y="400" font-size="23" fill="#8b949e">编译器只守形状</text>
+<text x="90" y="460" font-size="23" fill="#d29922">能编译 ≠ 做对了</text>
+<rect x="630" y="180" width="510" height="320" rx="16" fill="#161b22" stroke="#1f6feb" stroke-width="2"/>
+<text x="660" y="240" font-size="30" font-weight="700" fill="#e6edf3">Rattle：契约证明守</text>
+<text x="660" y="300" font-size="23" fill="#e6edf3">requires { index &lt; length }</text>
+<text x="660" y="350" font-size="23" fill="#8b949e">调用方先证明下标合法</text>
+<text x="660" y="400" font-size="23" fill="#8b949e">证明不了，就编不过</text>
+<text x="660" y="460" font-size="23" fill="#3fb950">无运行时边界检查</text>
+<text x="60" y="565" font-size="24" fill="#e6edf3">Rattle 不是产品，是信号：瓶颈从生成挪到了验证（研究预览，官方说勿用于生产）</text>
+</g>
+</svg>
