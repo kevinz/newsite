@@ -53,3 +53,4 @@ Agent 的上下文怎么供给：记忆的写入、压缩、检索与遗忘，�
 - [雷达 005：平台必须为其 Agent 的所作所为给出交代](/blog/radar-005-evidence-rings/)（2026-12-22，CNCF 全文翻译）
 - [雷达 006：掌控 harness，才能拥有你的主权](/blog/radar-006-control-the-harness/)（2026-12-22，CNCF 全文翻译）
 - [雷达 007：当黄金路径变成黄金笼子](/blog/radar-007-golden-cages/)（2026-12-22，platformengineering.com 全文翻译）
+- [雷达 008：我们正在进入软件奇点](/blog/radar-008-software-singularity/)（2026-12-22，Boris Cherny 全文翻译）
