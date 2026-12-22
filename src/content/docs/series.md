@@ -3,7 +3,7 @@ title: 系列总览
 description: DevOps Gold 的持续系列与企业级 AI 雷达：以「环境供给」为主线，讨论 Agent 的行动环境、记忆与上下文、可观测性与证据，以及模型层工程。
 ---
 
-DevOps Gold 讲**企业级 Agent 系统架构**——让 Agent 在企业里可信地工作。文章按系列组织，主线只有一条：**Agent 本体正在趋同，差异化在环境供给**。SRE 只是第一个住民，各种工作角色的 Agent 都适用同一套模型，系列会随之扩展。四个系列分别回答环境供给的四个问题——Agent 在哪里行动、它记得什么、它的行为如何被观测与审计、以及它依赖的模型层如何工程化。
+DevOps Gold 讲**企业级 Agent 系统架构**——让 Agent 在企业里可信地工作。文章按系列组织，主线只有一条：**Agent 本身正在趋同，差异化在环境供给**。SRE 只是第一个住民，各种工作角色的 Agent 都适用同一套模型，系列会随之扩展。四个系列分别回答环境供给的四个问题——Agent 在哪里行动、它记得什么、它的行为如何被观测与审计、以及它依赖的模型层如何工程化。
 
 这个站讲的是新路线，不是旧路线的维护手册：Agent 行业本身还新，路线没有定型，所以每篇先讲 why 和 what——为什么旧做法不够了、新路线长什么样——how 只讲到能验证判断的程度。新的实验、新的信息会持续进到对应系列里，索引随之更新。
 
@@ -13,8 +13,8 @@ DevOps Gold 讲**企业级 Agent 系统架构**——让 Agent 在企业里可�
 
 Agent 的行动环境怎么供给：Project 所有权、Golden Path、确定性 Gate、持久执行与 Evidence。代码与决策记录在 GitHub：[kevinz/env-kernel](https://github.com/kevinz/env-kernel)。
 
-- [Agent 本体趋同，差异化在环境供给](/blog/agentic-platform-kernel-environment-supply/)（2026-12-18）
-- [Project 是什么：应用系统 × 环境，和四种所有权形态](/blog/agentic-platform-kernel-project-ownership/)（2026-12-18）
+- [Agent 本身趋同，差异化在环境供给](/blog/agentic-platform-kernel-environment-supply/)（2026-12-18）
+- [Project 是什么：应用系统 × 环境，和四种所有权形态](/blog/agentic-platform-kernel-project-ownership/)（2026-12-22）
 
 后续路线图：授权三分 → Hybrid Golden Path → 持久执行与 Evidence → 五幕演示复盘。
 
@@ -51,3 +51,6 @@ Agent 的上下文怎么供给：记忆的写入、压缩、检索与遗忘，�
 - [雷达 002：什么是 Agentic Platform？](/blog/radar-002-what-is-agentic-platform/)（2026-12-21，Weave Intelligence 全文翻译）
 - [雷达 003：Agent harness 设计是一项平台工程工作](/blog/radar-003-agent-harness-design/)（2026-12-21，Weave Intelligence 全文翻译）
 - [雷达 004：什么是 AI 软件工厂？](/blog/radar-004-ai-software-factory/)（2026-12-21，Weave Intelligence 全文翻译）
+- [雷达 005：平台必须为其 Agent 的所作所为给出交代](/blog/radar-005-evidence-rings/)（2026-12-22，CNCF 全文翻译）
+- [雷达 006：掌控 harness，才能拥有你的主权](/blog/radar-006-control-the-harness/)（2026-12-22，CNCF 全文翻译）
+- [雷达 007：当黄金路径变成黄金笼子](/blog/radar-007-golden-cages/)（2026-12-22，platformengineering.com 全文翻译）
