@@ -13,7 +13,7 @@ tags:
 draft: false
 ---
 
-> Ben Zeng，平台工程 / AI Infra 架构师。这是「Agentic Platform Kernel」系列的第二篇，只讲一个判断：为什么所有权是 Agent 环境供给的第一个问题。上一篇讲[本体趋同、差异化在环境供给](/blog/agentic-platform-kernel-environment-supply/)，细节在代码仓库 [kevinz/env-kernel](https://github.com/kevinz/env-kernel) 里。
+> Ben Zeng，平台工程 / AI Infra 架构师。这是「Agentic Platform Kernel」系列的第二篇，只讲一个判断：为什么所有权是 Agent 环境供给的第一个问题。上一篇讲[本身趋同、差异化在环境供给](/blog/agentic-platform-kernel-environment-supply/)，细节在代码仓库 [kevinz/env-kernel](https://github.com/kevinz/env-kernel) 里。
 
 ![Project = 应用系统 × 环境，四种所有权形态从 Native Owned 到 External Unowned，控制力递减、行动约束递增](/images/agentic-platform-kernel-project-ownership-hero.svg)
 
@@ -67,5 +67,5 @@ Bound 形态通过显式的 ResourceBinding（资源绑定）声明：演示里�
 ## 参考
 
 - 本文 POC 代码、ADR（架构决策记录）与五幕演示脚本：[kevinz/env-kernel](https://github.com/kevinz/env-kernel)
-- 系列上一篇：[Agent 本体趋同，差异化在环境供给](/blog/agentic-platform-kernel-environment-supply/)
+- 系列上一篇：[Agent 本身趋同，差异化在环境供给](/blog/agentic-platform-kernel-environment-supply/)
 - Kubernetes Namespace 与资源模型：[kubernetes.io](https://kubernetes.io/docs/concepts/overview/working-with-objects/)
