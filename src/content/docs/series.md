@@ -15,6 +15,7 @@ Agent 的行动环境怎么供给：Project 所有权、Golden Path、确定性 
 
 - [Agent 本身趋同，差异化在环境供给](/blog/agentic-platform-kernel-environment-supply/)（2026-12-18）
 - [Project 是什么：应用系统 × 环境，和四种所有权形态](/blog/agentic-platform-kernel-project-ownership/)（2026-12-22）
+- [Gate 有两种形态，缺一不可](/blog/agentic-platform-kernel-hybrid-gate/)（2026-12-22）
 
 后续路线图：授权三分 → Hybrid Golden Path → 持久执行与 Evidence → 五幕演示复盘。
 
