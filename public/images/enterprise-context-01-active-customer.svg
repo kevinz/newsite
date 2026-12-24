@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="sans-serif">
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="480" y="44" font-size="24" font-weight="bold" text-anchor="middle" fill="#1a1a1a">CRD 治理执行，业务层先要裁决语义</text>
+<rect x="40" y="80" width="400" height="260" rx="12" fill="#eef4fb" stroke="#3a6ea5" stroke-width="2"/>
+<text x="240" y="118" font-size="20" font-weight="bold" text-anchor="middle" fill="#1a1a1a">基础设施层：定义无争议</text>
+<text x="240" y="158" font-size="17" text-anchor="middle" fill="#333">replicas = 3，没有部门口径之争</text>
+<text x="240" y="198" font-size="17" text-anchor="middle" fill="#333">ownerReference 树 + controller 调和</text>
+<text x="240" y="238" font-size="17" text-anchor="middle" fill="#333">治理自动发生，不用开会</text>
+<text x="240" y="292" font-size="18" font-weight="bold" text-anchor="middle" fill="#3a6ea5">问题是执行 → 交给机器</text>
+<rect x="520" y="80" width="400" height="260" rx="12" fill="#fdf0ec" stroke="#c2543a" stroke-width="2"/>
+<text x="720" y="118" font-size="20" font-weight="bold" text-anchor="middle" fill="#1a1a1a">业务层：定义即争议</text>
+<text x="720" y="158" font-size="17" text-anchor="middle" fill="#333">活跃客户：30 天订单 vs 90 天登录</text>
+<text x="720" y="198" font-size="17" text-anchor="middle" fill="#333">两个期望状态在打架，无从调和</text>
+<text x="720" y="238" font-size="17" text-anchor="middle" fill="#333">分析域重治理 · 作业域强约束动作</text>
+<text x="720" y="292" font-size="18" font-weight="bold" text-anchor="middle" fill="#c2543a">真值靠裁决 → 先建语义控制面</text>
+<text x="480" y="386" font-size="16" text-anchor="middle" fill="#666">实测：已发布口径排在草稿之后，系统不标冲突（Unity Ontology demo，2026-12-24）</text>
+</svg>

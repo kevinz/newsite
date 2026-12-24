@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" font-family="sans-serif">
+<rect width="960" height="460" fill="#ffffff"/>
+<text x="480" y="44" font-size="24" font-weight="bold" text-anchor="middle" fill="#1a1a1a">裁决做了，却没分发到检索里</text>
+<text x="480" y="82" font-size="17" text-anchor="middle" fill="#333">搜索「活跃客户」的实测排名（Unity Ontology demo，2026-12-24）</text>
+<rect x="180" y="110" width="600" height="62" rx="10" fill="#f3f3f3" stroke="#999" stroke-width="1.5"/>
+<text x="210" y="148" font-size="18" fill="#1a1a1a">1　wiki 旧定义（90 天内完成订单）</text>
+<rect x="180" y="186" width="600" height="62" rx="10" fill="#fdf0ec" stroke="#c2543a" stroke-width="2"/>
+<text x="210" y="224" font-size="18" fill="#1a1a1a">2　增长口径（90 天登录）· 草稿未发布</text>
+<rect x="180" y="262" width="600" height="62" rx="10" fill="#eef4fb" stroke="#3a6ea5" stroke-width="2"/>
+<text x="210" y="300" font-size="18" font-weight="bold" fill="#1a1a1a">3　销售口径（30 天订单）· 已正式发布</text>
+<text x="480" y="368" font-size="18" font-weight="bold" text-anchor="middle" fill="#c2543a">无冲突标记 · 排序不看发布状态</text>
+<text x="480" y="404" font-size="16" text-anchor="middle" fill="#666">发布状态不进排序和可见性，就只是个标签</text>
+</svg>

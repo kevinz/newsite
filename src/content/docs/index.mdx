@@ -1,6 +1,6 @@
 ---
 title: 企业级 Agent 系统架构
-description: 企业级 Agent 系统架构——让 Agent 在企业里可信地工作。四个持续系列与企业级 AI 雷达：行动环境、记忆系统、可观测性 2.0、AI Infra 与外部信号追踪，讲新路线，先讲 why 与 what，再讲 how。
+description: 企业级 Agent 系统架构——让 Agent 在企业里可信地工作。五个持续系列与企业级 AI 雷达：行动环境、记忆系统、企业上下文、可观测性 2.0、AI Infra 与外部信号追踪，讲新路线，先讲 why 与 what，再讲 how。
 template: splash
 hero:
   title: DevOps Gold
@@ -22,7 +22,7 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
 
 这个站讲**企业级 Agent 系统架构**：Agent 进入企业组织之后，如何被拥有、被约束、被审计、被恢复。SRE 只是第一个住民——后面客服、销售、财务等各种工作角色的 Agent，适用的都是同一套模型。Agent 是个新行当，路线还没定型；这个站不守旧路线，也不做纯实操教程，它追踪一条新路线——**Agent 本身正在趋同，差异化在环境供给**。每篇文章先讲清 why（为什么旧做法不够了）和 what（新路线长什么样），how 只讲到能验证判断的程度，实施细节下沉到代码仓库和后续篇章。
 
-四个系列是这条路线的四个切面，外加一个追踪外部信号的雷达栏目，关心的读者可以直接切进自己那一类：
+五个系列是这条路线的五个切面，外加一个追踪外部信号的雷达栏目，关心的读者可以直接切进自己那一类：
 
 <CardGrid>
 	<Card title="Agentic Platform Kernel" icon="rocket">
@@ -30,6 +30,9 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
 	</Card>
 	<Card title="Agent 记忆系统" icon="seti">
 		Agent 的**上下文**怎么供给：记忆的写入、压缩、检索与遗忘，以及它们在真实噪声下的失效方式。[进入系列](/series/#agent-记忆系统)
+	</Card>
+	<Card title="企业上下文" icon="document">
+		业务层定义有争议时，企业上下文**谁说了算、归谁所有**：口径裁决、所有权字段与发布闸门。[进入系列](/series/#企业上下文)
 	</Card>
 	<Card title="可观测性 2.0（筹备中）" icon="open-book">
 		**反馈与证据**怎么供给：宽事件、列式存储与 BubbleUp，为什么可观测性是 Agent 环境的一部分。首篇筹备中。[查看路线图](/series/#可观测性-20)
@@ -53,6 +56,9 @@ DevOps Gold 写给正在把 Agent 带进企业组织的**平台与架构负责�
 推理循环会被模型厂商和框架收敛，半衰期很短；真正拉开差距的，是 Agent 生活在什么环境里——所有权、权限边界、确定性门禁、持久执行与证据。平台的活，是把这套环境供给做好，让 Agent 在企业里可信地工作。
 
 ## 最新内容
+
+- `2026-12-24` · 原创 · [企业上下文归谁所有](/blog/enterprise-context-02-context-ownership/)
+- `2026-12-24` · 原创 · [活跃客户，到底谁说了算](/blog/enterprise-context-01-active-customer/)
 
 - `2026-12-22` · 原创 · [Gate 有两种形态，缺一不可](/blog/agentic-platform-kernel-hybrid-gate/)
 
