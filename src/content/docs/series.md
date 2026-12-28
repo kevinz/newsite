@@ -17,8 +17,12 @@ Agent 的行动环境怎么供给：Project 所有权、Golden Path、确定性 
 - [Project 是什么：应用系统 × 环境，和四种所有权形态](/blog/agentic-platform-kernel-project-ownership/)（2026-12-22）
 - [Gate 有两种形态，缺一不可](/blog/agentic-platform-kernel-hybrid-gate/)（2026-12-22）
 - [意图可以人人提，生产不能人人捅](/blog/agentic-platform-kernel-intent-frontdoor/)（2026-12-28）
+- [企业平台最容易长成的四种样子](/blog/agentic-platform-kernel-platform-four-shapes/)（2026-12-28）
+- [别给 Agent 发长期工牌](/blog/agentic-platform-kernel-agent-credential/)（2026-12-28）
+- [审批不是审查细节，是对齐意图](/blog/agentic-platform-kernel-approval-intent/)（2026-12-28）
+- [人变少了，边界更要划清](/blog/agentic-platform-kernel-multi-project-boundary/)（2026-12-28）
 
-后续路线图：授权三分 → Hybrid Golden Path → 持久执行与 Evidence → 五幕演示复盘。
+后续路线图：Hybrid Golden Path → 持久执行与 Evidence → 五幕演示复盘。
 
 ## Agent 记忆系统
 
