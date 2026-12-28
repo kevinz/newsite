@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" font-family="sans-serif">
+<rect width="1200" height="760" fill="#ffffff"/>
+<text x="600" y="52" text-anchor="middle" font-size="34" font-weight="bold" fill="#1a1a2e">意图民主化，秩序中心化</text>
+<!-- intent layer -->
+<rect x="150" y="90" width="900" height="110" rx="14" fill="#e8f4fd" stroke="#4a90d9" stroke-width="2"/>
+<text x="600" y="132" text-anchor="middle" font-size="26" font-weight="bold" fill="#1a1a2e">意图层 · 人人可提</text>
+<text x="600" y="170" text-anchor="middle" font-size="21" fill="#444">业务人员 / Agent：我要什么 · 连什么数据 · 谁负责</text>
+<path d="M600 200 L600 242" stroke="#888" stroke-width="3" marker-end="url(#a)"/>
+<!-- frontdoor -->
+<rect x="150" y="248" width="900" height="110" rx="14" fill="#fff4e0" stroke="#e0a030" stroke-width="2"/>
+<text x="600" y="290" text-anchor="middle" font-size="26" font-weight="bold" fill="#1a1a2e">轻薄前门 · 可以很多个，流程可换</text>
+<text x="600" y="328" text-anchor="middle" font-size="21" fill="#444">登记用途与数据连接 · 查重 · 确认 owner · 实验/生产分级 · 预算</text>
+<text x="600" y="352" text-anchor="middle" font-size="19" fill="#888">把意图翻译成声明</text>
+<path d="M600 358 L600 400" stroke="#888" stroke-width="3" marker-end="url(#a)"/>
+<!-- order layer -->
+<rect x="150" y="406" width="900" height="150" rx="14" fill="#eaf7ea" stroke="#3a9e4f" stroke-width="2.5"/>
+<text x="600" y="450" text-anchor="middle" font-size="26" font-weight="bold" fill="#1a1a2e">秩序层 · 只有一套，秩序不可换</text>
+<text x="600" y="492" text-anchor="middle" font-size="21" fill="#333">Project 所有权 · ResourceBinding · ToolGrant 信封</text>
+<text x="600" y="528" text-anchor="middle" font-size="21" fill="#333">Gate 双形态裁决 · GoldenPath · Approval · Evidence</text>
+<path d="M600 556 L600 598" stroke="#888" stroke-width="3" marker-end="url(#a)"/>
+<rect x="350" y="604" width="500" height="72" rx="12" fill="#f2f2f2" stroke="#999" stroke-width="2"/>
+<text x="600" y="648" text-anchor="middle" font-size="23" fill="#1a1a2e">真实生产系统 · 全公司的事实</text>
+<!-- bypass warning -->
+<path d="M1085 145 L1085 640 L862 640" fill="none" stroke="#d94a4a" stroke-width="3" stroke-dasharray="9 7"/>
+<text x="1112" y="400" font-size="20" fill="#d94a4a" transform="rotate(90 1112 400)" text-anchor="middle">捅穿层：局部小收益，组织大账</text>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#888"/></marker></defs>
+</svg>
