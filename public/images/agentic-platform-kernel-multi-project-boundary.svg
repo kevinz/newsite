@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="sans-serif">
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="44" font-size="26" font-weight="bold" text-anchor="middle" fill="#1a1a1a">人变少了，边界更要划清</text>
+<text x="480" y="74" font-size="15" text-anchor="middle" fill="#555">Project 是边界 · Binding 是协同 · Agent 是居民 · Kernel 是秩序</text>
+<!-- Projects -->
+<g font-size="15">
+<rect x="60" y="120" width="240" height="300" rx="14" fill="#eef4ff" stroke="#3b6fd4" stroke-width="2"/>
+<text x="180" y="152" font-weight="bold" text-anchor="middle" fill="#1a3a6b">支付 Project</text>
+<text x="180" y="190" text-anchor="middle" fill="#333">Agent（居民）</text>
+<text x="180" y="222" text-anchor="middle" fill="#333">资源 · owner · Gate</text>
+<rect x="95" y="255" width="170" height="44" rx="8" fill="#ffffff" stroke="#3b6fd4"/>
+<text x="180" y="283" text-anchor="middle" fill="#1a3a6b">ServiceBinding 绑定</text>
+<text x="180" y="345" text-anchor="middle" fill="#666" font-size="13">要用风控校验</text>
+<text x="180" y="368" text-anchor="middle" fill="#666" font-size="13">版本 / 操作 / 配额 / 租期</text>
+
+<rect x="660" y="120" width="240" height="300" rx="14" fill="#eefbf0" stroke="#2e9e5b" stroke-width="2"/>
+<text x="780" y="152" font-weight="bold" text-anchor="middle" fill="#14532d">风控 Project</text>
+<text x="780" y="190" text-anchor="middle" fill="#333">Agent（居民）</text>
+<text x="780" y="222" text-anchor="middle" fill="#333">资源 · owner · Gate</text>
+<rect x="695" y="255" width="170" height="44" rx="8" fill="#ffffff" stroke="#2e9e5b"/>
+<text x="780" y="283" text-anchor="middle" fill="#14532d">ServiceExport 导出</text>
+<text x="780" y="345" text-anchor="middle" fill="#666" font-size="13">提供校验服务</text>
+<text x="780" y="368" text-anchor="middle" fill="#666" font-size="13">底线 / 允许谁用 / 配额</text>
+
+<rect x="360" y="120" width="240" height="130" rx="14" fill="#fff7e8" stroke="#d4883b" stroke-width="2"/>
+<text x="480" y="152" font-weight="bold" text-anchor="middle" fill="#6b3a1a">增长 Project</text>
+<text x="480" y="190" text-anchor="middle" fill="#333">自己的 Agent 与边界</text>
+<text x="480" y="218" text-anchor="middle" fill="#666" font-size="13">不共用爆炸半径</text>
+</g>
+<!-- Binding arrows -->
+<g stroke="#333" stroke-width="2" fill="none" marker-end="url(#arr)">
+<path d="M300 277 L660 277"/>
+<path d="M660 315 L300 315" stroke-dasharray="6 4"/>
+</g>
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#333"/></marker></defs>
+<g font-size="13" fill="#333" text-anchor="middle">
+<text x="480" y="265">双边审批（防自批）· 双边 Gate</text>
+<text x="480" y="340">短时凭据 ≤5 分钟 · 双边 Evidence</text>
+</g>
+<!-- forbidden -->
+<g font-size="14">
+<path d="M180 420 L780 470" stroke="#d43b3b" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="480" y="462" text-anchor="middle" fill="#d43b3b">✕ 直接伸手进别人的库 / 共用一把全公司钥匙</text>
+</g>
+<text x="480" y="512" font-size="13" text-anchor="middle" fill="#888">协同靠绑定，不靠伸手；撤销立刻生效，不靠消费方自觉</text>
+</svg>
