@@ -74,3 +74,7 @@ Platform Weekly（平台工程周报）2026 年圣诞特刊讲了几个圆桌见
 - Sam Barlien, *Your whole company are now coders. That's a platform problem.*, Platform Weekly, 2026-12-25（AWS re:Invent 圆桌个案转述，非统计）https://platformweekly.com/p/everyone-in-your-company-is-now-a-coder
 - Weave Intelligence, *10 platform engineering predictions for 2027*, 2026-12-23（业务用户客群 34%→预计 2027 年底 >70%，n=256 自选样本）
 - env-kernel: [kevinz/env-kernel](https://github.com/kevinz/env-kernel)
+
+---
+
+本文在[五根柱子地图](/series/#五根柱子这个系列的地图)上：**句柄柱** · 下一站审批 · [看真实演示](https://agenv.pages.dev/)

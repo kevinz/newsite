@@ -82,3 +82,7 @@ make verify   # 9/9 PASS
 - Cedar：https://www.cedarpolicy.com
 - Prometheus：https://prometheus.io
 - Temporal：https://temporal.io
+
+---
+
+本文在[五根柱子地图](/series/#五根柱子这个系列的地图)上：**Gate柱** · 下一站审批 · [看真实演示](https://agenv.pages.dev/)

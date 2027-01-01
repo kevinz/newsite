@@ -68,3 +68,7 @@ Agent 进企业干活是必然的，钥匙怎么发决定了它干活的上限�
 
 - Weave Intelligence, *10 platform engineering predictions for 2027*, 2026-12-23（agent 身份数据：半数借用开发者身份、仅 9% 以自身身份用平台，n=256 自选样本）
 - env-kernel: [kevinz/env-kernel](https://github.com/kevinz/env-kernel)（policy compiler POC 已发布，2026-12-25；Credential Broker 契约 ADR-0006）
+
+---
+
+本文在[五根柱子地图](/series/#五根柱子这个系列的地图)上：**句柄柱** · 下一站Gate · [看真实演示](https://agenv.pages.dev/)
