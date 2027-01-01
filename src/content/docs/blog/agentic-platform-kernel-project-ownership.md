@@ -69,3 +69,7 @@ Bound 形态通过显式的 ResourceBinding（资源绑定）声明：演示里�
 - 本文 POC 代码、ADR（架构决策记录）与五幕演示脚本：[kevinz/env-kernel](https://github.com/kevinz/env-kernel)
 - 系列上一篇：[Agent 本身趋同，差异化在环境供给](/blog/agentic-platform-kernel-environment-supply/)
 - Kubernetes Namespace 与资源模型：[kubernetes.io](https://kubernetes.io/docs/concepts/overview/working-with-objects/)
+
+---
+
+本文在[五根柱子地图](/series/#五根柱子这个系列的地图)上：**环境柱** · 下一站句柄 · [看真实演示](https://agenv.pages.dev/)

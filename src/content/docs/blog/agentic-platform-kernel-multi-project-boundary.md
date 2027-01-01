@@ -67,3 +67,7 @@ draft: false
 - CNCF kcp：APIExport / APIBinding
 - GCP Resource Hierarchy：Project 作为所有权与权限边界
 - Kubernetes Namespace
+
+---
+
+本文在[五根柱子地图](/series/#五根柱子这个系列的地图)上：**环境柱** · 下一站句柄 · [看真实演示](https://agenv.pages.dev/)

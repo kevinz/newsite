@@ -71,3 +71,7 @@ draft: false
 - Kubernetes：Namespace、CRD 与声明式资源模型
 - Spring Cloud：库模式治理的代表形态
 - Temporal：持久化工作流引擎
+
+---
+
+本文在[五根柱子地图](/series/#五根柱子这个系列的地图)上：**环境柱** · 下一站句柄 · [看真实演示](https://agenv.pages.dev/)

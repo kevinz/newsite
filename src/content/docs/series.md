@@ -13,6 +13,20 @@ DevOps Gold 讲**企业级 Agent 系统架构**——让 Agent 在企业里可�
 
 Agent 的行动环境怎么供给：Project 所有权、Golden Path、确定性 Gate、持久执行与 Evidence。代码与决策记录在 GitHub：[kevinz/env-kernel](https://github.com/kevinz/env-kernel)。
 
+### 五根柱子——这个系列的地图
+
+Agent 本身正在趋同，差异化在环境供给。这个系列把「环境」拆成五根柱子：它住在哪、手里拿什么、谁能说不、人怎么点头、事后拿什么交代。每柱一篇代表作，配一个可点开看的真实演示——不是示意图，是 CI 里真跑的集群证据。演示入口：[agenv.pages.dev](https://agenv.pages.dev/)。
+
+1. **环境**——先划地，再谈能干什么。Agent 住在一个有 owner、有边界的 Project 里，边界之外它看不见也碰不着。代表作：[Agent 本身趋同，差异化在环境供给](/blog/agentic-platform-kernel-environment-supply/)。演示看环抱图：Agent 被环境实体环绕的全景。
+2. **句柄**——不发钥匙，发一次性通行证。Agent 拿到的不是密钥，是对某个动作的受限引用，过期作废、可撤销。代表作：[别给 Agent 发长期工牌](/blog/agentic-platform-kernel-agent-credential/)。演示看撤销后旧通行证被拒（403）。
+3. **Gate**——说不的不是另一个 AI，是确定性规则。策略在执行前判、指标在执行后判，判定不靠模型心情。代表作：[Gate 有两种形态，缺一不可](/blog/agentic-platform-kernel-hybrid-gate/)。演示看策略收紧后危险动作被拦、正常动作照常。
+4. **审批**——人审的不是细节，是意图对没对齐。审批绑定提案摘要，看得见改什么、批的是哪一版。代表作：[审批不是审查细节，是对齐意图](/blog/agentic-platform-kernel-approval-intent/)。演示看正常调用全线：提案→审批→执行→证据。
+5. **证据**——每一次放行和拦截都留痕，事后能复盘、能对比、能交代。原创代表作在建，先看[雷达 005：平台必须为其 Agent 的所作所为给出交代](/blog/radar-005-evidence-rings/)。演示看 Run Delta：本次运行与基线的语义差异。
+
+环境定边界，句柄定手里有什么，Gate 在调用时判定，审批把人的意图钉在判定之前，证据把判定之后的一切留下来——五柱是一条线上的五站，不是五个孤岛。术语速记：Project 是应用系统 × 环境的行动单元；句柄是对动作的受限引用而非密钥；Gate 是确定性判定门；EvidenceBundle 是一次运行的证据包。
+
+文章清单（按时间）：
+
 - [Agent 本身趋同，差异化在环境供给](/blog/agentic-platform-kernel-environment-supply/)（2026-12-18）
 - [Project 是什么：应用系统 × 环境，和四种所有权形态](/blog/agentic-platform-kernel-project-ownership/)（2026-12-22）
 - [Gate 有两种形态，缺一不可](/blog/agentic-platform-kernel-hybrid-gate/)（2026-12-22）

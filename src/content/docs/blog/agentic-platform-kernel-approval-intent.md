@@ -92,3 +92,7 @@ Kelsey Hightower 在 PlatformCon 2026 讲过一句类似的话：Infer once, exp
 - METR, Anthropic alignment/control assessments, 2026-12-22（blocking classifier 15%）
 - Kelsey Hightower, *ZTA: Zero Token Architecture*, PlatformCon 2026, 2026-06-25
 - env-kernel: [kevinz/env-kernel](https://github.com/kevinz/env-kernel)
+
+---
+
+本文在[五根柱子地图](/series/#五根柱子这个系列的地图)上：**审批柱** · 下一站证据 · [看真实演示](https://agenv.pages.dev/)

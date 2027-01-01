@@ -101,3 +101,7 @@ Agent 也一样。**真正拉开差距的，是 Agent 生活在什么环境里�
 - Kubernetes 资源模型与 RBAC/admission：[kubernetes.io](https://kubernetes.io/docs/concepts/overview/working-with-objects/)
 - Temporal 持久执行：[temporal.io](https://temporal.io/)
 - Cedar 策略语言：[cedarpolicy.com](https://www.cedarpolicy.com/)
+
+---
+
+本文在[五根柱子地图](/series/#五根柱子这个系列的地图)上：**环境柱** · 下一站句柄 · [看真实演示](https://agenv.pages.dev/)
